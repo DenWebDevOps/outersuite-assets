@@ -6,7 +6,18 @@ Static scripts for the OuterSuite marketing site on Webflow, served through jsDe
 |---|---|
 | `js/site.js` | every page |
 | `js/hx.js` | every page |
-| `js/home-preview.js` | Home and the 5 other pages with the preview strip |
+| `js/home-preview.js` | Home, /platform, /platform/agents, /purchasing and the other pages with the preview strip |
+| `js/supplier-bill.js` | /job-cost |
+| `js/reporting.js` | /reporting |
+| `js/commercial-contacts.js` | /prospecting |
+| `js/pp-vendor.js` | /vendor-management |
+| `js/client-communication.js` | /client-communication |
+| `js/permit-register.js` | /permits |
+| `js/rtf-text.js`, `js/purchase-release.js` | /purchasing |
+| `js/job-tour.js` | /tour |
+| `js/rs-calc.js` | /tools |
+| `js/faq.js` | /faq |
+| `js/rs-int.js` | /integrations |
 
 The files are copied unchanged from the prototype at outersuite-contractors.vercel.app/assets/.
 
