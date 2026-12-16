@@ -18,8 +18,14 @@ Static scripts for the OuterSuite marketing site on Webflow, served through jsDe
 | `js/rs-calc.js` | /tools |
 | `js/faq.js` | /faq |
 | `js/rs-int.js` | /integrations |
+| `js/od-calc.js`, `js/od-scene.js` | the /outerdoc/* feature pages |
+| `js/proposal-template.js` | /outerdoc/converter |
+| `js/proposal-diagrams.js` | /outerdoc/drawings/builder |
+| `js/proposal-activity.js` | /outerdoc/e-signature/proposal-activity |
+| `js/document-connections.js` | /outerdoc/photo-reports |
+| `js/scope-review.js`, `js/rtf-text.js` | /outerdoc/scope-library |
 
-The files are copied unchanged from the prototype at outersuite-contractors.vercel.app/assets/.
+The files are copied unchanged from the prototype at outersuite-contractors.vercel.app/assets/ (the OuterDoc ones from /assets/outerdoc/od/).
 
 Link them by commit, not by branch, so a change never reaches the live site until the Webflow script tag is updated:
 
