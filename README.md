@@ -24,8 +24,9 @@ Static scripts for the OuterSuite marketing site on Webflow, served through jsDe
 | `js/proposal-activity.js` | /outerdoc/e-signature/proposal-activity |
 | `js/document-connections.js` | /outerdoc/photo-reports |
 | `js/scope-review.js`, `js/rtf-text.js` | /outerdoc/scope-library |
+| `js/closeout.js`, `js/daily-report.js`, `js/transmittal.js`, `js/flooring-exhibit.js` (+ `js/rtf-text.js`), `js/billing-review.js`, `js/purchase-order.js`, `js/owner-rfi.js`, `js/restoration-scope.js` | the OuterDoc example pages (/outerdoc-examples/*), loaded from each item's Page body |
 
-The files are copied unchanged from the prototype at outersuite-contractors.vercel.app/assets/ (the OuterDoc ones from /assets/outerdoc/od/).
+The files are copied unchanged from the prototype at outersuite-contractors.vercel.app/assets/ (the OuterDoc ones from /assets/outerdoc/od/), except weekly-reports.js, trade-rfp.js and restoration-scope.js, which look up their download files on the Webflow CDN.
 
 Link them by commit, not by branch, so a change never reaches the live site until the Webflow script tag is updated:
 
