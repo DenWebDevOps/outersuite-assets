@@ -6,6 +6,7 @@ Static scripts for the OuterSuite marketing site on Webflow, served through jsDe
 |---|---|
 | `js/site.js` | every page |
 | `js/hx.js` | every page |
+| `js/ux.js` | every page, both sites: cards open from anywhere when only the heading links; FAQ answers open smoothly, one at a time (2026-12-19) |
 | `js/home-preview.js` | Home, /platform, /platform/agents, /purchasing and the other pages with the preview strip |
 | `js/supplier-bill.js` | /job-cost |
 | `js/reporting.js` | /reporting |
